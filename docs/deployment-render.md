@@ -16,7 +16,7 @@ Fuentes: [Next.js en Render](https://render.com/docs/deploy-nextjs-app), [Bluepr
 4. El build instala dependencias, ejecuta `deploy:check` y compila la aplicación. La etapa pre-deploy ejecuta las migraciones sobre la nueva base de Render. Ninguna etapa ejecuta el seed ni importa información local.
 5. Esperar estado **Live** y copiar la dirección HTTPS real mostrada por Render. Abrir `/api/health`: debe responder `{"status":"ok"}` sin información privada.
 6. Abrir esa dirección en el teléfono con datos móviles, crear la cuenta del propietario y su organización. La nube comienza vacía: las cuentas locales no se copian. El nuevo gimnasio exige el primer pago SaaS confirmado.
-7. Desde **Shell** del servicio, conceder acceso de administrador de plataforma a la cuenta real autorizada. Como Render proporciona el entorno y no existe `.env`, ejecutar `node node_modules/tsx/dist/cli.mjs scripts/platform-admin.ts --email CORREO_REAL`. No usar el correo ficticio demo. Configurar instrucciones de pago en `/platform`; la integración Payphone y Meta sigue pendiente.
+7. Desde **Shell** del servicio, conceder acceso de administrador de plataforma a la cuenta real autorizada. Como Render proporciona el entorno y no existe `.env`, ejecutar `node node_modules/tsx/dist/cli.mjs scripts/platform-admin.ts --email CORREO_REAL`. No usar el correo ficticio demo. Configurar instrucciones de pago en `/platform`; la integración de cobros automáticos con Datafast y la conexión con Meta siguen pendientes.
 
 Si no tienes acceso a Render/GitHub o no has contratado recursos, estos pasos quedan preparados pero **no existe todavía una dirección pública funcional**.
 
